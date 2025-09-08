@@ -1,0 +1,197 @@
+/* ResQMesh Global Styles */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f5f5f5;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Leaflet map responsive styles */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Custom marker styles */
+.custom-marker {
+  background: transparent !important;
+  border: none !important;
+}
+
+/* Responsive utilities */
+@media (max-width: 600px) {
+  .MuiContainer-root {
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  
+  .MuiTabs-root .MuiTabs-flexContainer {
+    justify-content: center;
+  }
+  
+  .MuiTab-root {
+    min-width: auto !important;
+    padding: 6px 8px !important;
+  }
+  
+  .MuiCardContent-root {
+    padding: 16px 12px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .MuiGrid-container {
+    margin: 0 !important;
+    width: 100% !important;
+  }
+  
+  .MuiGrid-item {
+    padding-left: 8px !important;
+    padding-top: 8px !important;
+  }
+}
+
+/* Loading states */
+.loading-shimmer {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Accessibility improvements */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .MuiButton-contained {
+    border: 2px solid !important;
+  }
+  
+  .MuiChip-root {
+    border: 2px solid !important;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  body {
+    background-color: #121212;
+    color: #ffffff;
+  }
+}
+
+/* Print styles */
+@media print {
+  .MuiAppBar-root,
+  .MuiTabs-root,
+  .MuiButton-root {
+    display: none !important;
+  }
+  
+  .MuiContainer-root {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  
+  .leaflet-container {
+    height: 300px !important;
+  }
+}
+
+/* Focus indicators for accessibility */
+.MuiButton-root:focus,
+.MuiTab-root:focus,
+.MuiTextField-root:focus-within {
+  outline: 2px solid #1976d2 !important;
+  outline-offset: 2px !important;
+}
+
+/* Custom scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1;
+}
+
+/* Ensure proper spacing on mobile */
+@media (max-width: 600px) {
+  .MuiList-root {
+    padding: 4px 0 !important;
+  }
+  
+  .MuiListItem-root {
+    padding: 8px 12px !important;
+  }
+  
+  .MuiDialogContent-root {
+    padding: 16px 12px !important;
+  }
+  
+  .MuiDialogActions-root {
+    padding: 8px 12px !important;
+  }
+}
+
+/* Improve touch targets on mobile */
+@media (max-width: 600px) {
+  .MuiButton-root {
+    min-height: 44px !important;
+  }
+  
+  .MuiIconButton-root {
+    padding: 12px !important;
+  }
+  
+  .MuiChip-root {
+    height: 36px !important;
+  }
+}
