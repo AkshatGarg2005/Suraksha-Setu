@@ -74,7 +74,7 @@ const NavBar = () => {
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent'
             }}>
-              ResqMesh
+              Suraksha-Setu
             </Typography>
           </Box>
           

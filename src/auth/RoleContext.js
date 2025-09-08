@@ -12,12 +12,12 @@ export const useRole = () => {
 
 export const RoleProvider = ({ children }) => {
   const [role, setRole] = useState(() => {
-    return localStorage.getItem('resqmesh_role') || 'responder';
+    return localStorage.getItem('suraksha_setu_role') || 'responder';
   });
 
   const switchRole = (newRole) => {
     setRole(newRole);
-    localStorage.setItem('resqmesh_role', newRole);
+    localStorage.setItem('suraksha_setu_role', newRole);
   };
 
   const isOfficial = role === 'official';

@@ -88,7 +88,7 @@ const Login = () => {
                 <Security sx={{ fontSize: '2.5rem' }} />
               </Avatar>
               <Typography variant="h3" sx={{ fontWeight: 700, mb: 1 }}>
-                ResqMesh
+                Suraksha-Setu
               </Typography>
               <Typography variant="h6" sx={{ opacity: 0.9 }}>
                 Emergency Response Platform

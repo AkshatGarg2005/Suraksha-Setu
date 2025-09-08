@@ -1,8 +1,8 @@
-# ResqMesh
+# Suraksha-Setu
 
 **Emergency Response Coordination Platform**
 
-ResqMesh is a comprehensive emergency response platform that facilitates real-time communication and coordination between emergency responders and command centers during crisis situations.
+Suraksha-Setu is a comprehensive emergency response platform that facilitates real-time communication and coordination between emergency responders and command centers during crisis situations.
 
 ## Features
 
