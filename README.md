@@ -1,70 +1,112 @@
-# Getting Started with Create React App
+# ResqMesh
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Emergency Response Coordination Platform**
+
+ResqMesh is a comprehensive emergency response platform that facilitates real-time communication and coordination between emergency responders and command centers during crisis situations.
+
+## Features
+
+- **Dual Interface System**
+  - **Responder Dashboard**: For field responders to report situations, request resources, and communicate
+  - **Command Center**: For emergency officials to manage incidents, allocate resources, and coordinate responses
+
+- **Real-time Communication**
+  - Live messaging system between responders and command
+  - Situation reporting with status updates
+  - Resource request management
+
+- **Interactive Mapping**
+  - Geographic visualization of incidents and responders
+  - Location-based emergency coordination
+  - Real-time position tracking
+
+- **Role-Based Access Control**
+  - Secure authentication with Firebase
+  - Separate interfaces for responders and officials
+  - Protected routes based on user roles
+
+- **Resource Management**
+  - Request and track emergency resources
+  - Categorized resource types (medical, shelter, food, etc.)
+  - Priority-based allocation system
+
+## Tech Stack
+
+- **Frontend**: React 19, Material-UI
+- **Authentication**: Firebase Auth
+- **Database**: Firebase Firestore
+- **Mapping**: React Leaflet
+- **Routing**: React Router v7
+- **Styling**: Material-UI + Custom CSS
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- Yarn package manager
+- Firebase project with Auth and Firestore enabled
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   yarn install
+   ```
+
+3. Configure Firebase:
+   - Create a `.env.local` file in the root directory
+   - Add your Firebase configuration variables
+
+4. Start the development server:
+   ```bash
+   yarn start
+   ```
+
+The app will open at [http://localhost:3000](http://localhost:3000)
 
 ## Available Scripts
 
-In the project directory, you can run:
-
 ### `yarn start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the app in development mode with hot reloading.
 
 ### `yarn test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Launches the test runner in interactive watch mode.
 
 ### `yarn build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Builds the app for production to the `build` folder.
 
 ### `yarn eject`
+**Note: This is irreversible!** Ejects from Create React App for full configuration control.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Project Structure
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+```
+src/
+├── auth/           # Authentication context and role management
+├── components/     # Reusable UI components
+├── pages/          # Main application pages
+├── state/          # Global state management
+└── styles.css      # Global styles
+```
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## User Roles
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **Responders**: Field personnel who report incidents and request resources
+- **Officials**: Command center staff who manage and coordinate emergency response
 
-## Learn More
+## Contributing
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. Follow the existing code style and patterns
+2. Use Material-UI components for consistency
+3. Ensure proper error handling and loading states
+4. Test role-based access controls
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Deployment
 
-### Code Splitting
+The app can be deployed to any static hosting service. Build the production version with `yarn build` and deploy the contents of the `build` folder.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## License
 
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `yarn build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Private project - all rights reserved.

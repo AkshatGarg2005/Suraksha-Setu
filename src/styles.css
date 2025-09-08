@@ -75,6 +75,58 @@ code {
   }
 }
 
+/* Spin animation for refresh button */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Enhanced gradients and animations */
+.gradient-background {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+/* Smooth transitions for all interactive elements */
+.MuiCard-root {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-2px) !important;
+}
+
+/* Enhanced focus states */
+.MuiButton-root:focus-visible,
+.MuiTab-root:focus-visible,
+.MuiIconButton-root:focus-visible {
+  outline: 3px solid #1976d2 !important;
+  outline-offset: 2px !important;
+}
+
+/* Pulse animation for navbar alerts */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 152, 0, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 10px rgba(255, 152, 0, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 152, 0, 0);
+  }
+}
+
+/* Glass morphism effects */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
 /* Accessibility improvements */
 .sr-only {
   position: absolute;
